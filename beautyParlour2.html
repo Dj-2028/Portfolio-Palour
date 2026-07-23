@@ -1,0 +1,1683 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sophia Rose - Professional Makeup Artist</title>
+    <meta name="description" content="Sophia Rose - Award-winning makeup artist specializing in bridal, editorial, and special effects makeup. Transforming beauty visions into reality.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;600;700;800&family=Cormorant+Garamond:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
+    
+    <style>
+        :root {
+            --primary-rose: #ff6b9d;
+            --primary-blush: #ffc2d4;
+            --accent-gold: #d4a574;
+            --accent-peach: #ffb4a2;
+            --accent-lavender: #c9a7eb;
+            --soft-cream: #fff8f3;
+            --charcoal: #2d2d2d;
+            --white: #ffffff;
+            --shadow-soft: 0 8px 32px rgba(255, 107, 157, 0.15);
+            --shadow-medium: 0 12px 40px rgba(255, 107, 157, 0.2);
+            --shadow-strong: 0 20px 60px rgba(255, 107, 157, 0.25);
+            --gradient-rose: linear-gradient(135deg, #ff6b9d 0%, #c9a7eb 100%);
+            --gradient-peach: linear-gradient(135deg, #ffb4a2 0%, #ffc2d4 100%);
+            --gradient-sunset: linear-gradient(135deg, #ff6b9d 0%, #ffb4a2 50%, #d4a574 100%);
+            --max-width: 1200px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            line-height: 1.5;
+            color: var(--charcoal);
+            background: var(--soft-cream);
+            overflow-x: hidden;
+            font-size: 16px;
+        }
+
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: 
+                radial-gradient(circle at 15% 20%, rgba(255, 107, 157, 0.06) 0%, transparent 40%),
+                radial-gradient(circle at 85% 30%, rgba(201, 167, 235, 0.06) 0%, transparent 40%),
+                linear-gradient(135deg, #fff8f3 0%, #ffe8f0 50%, #fff8f3 100%);
+            z-index: -1;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+
+        /* Hero Section - Optimized */
+        .hero {
+            min-height: 90vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 3rem 0;
+            background: linear-gradient(135deg, 
+                rgba(255, 248, 243, 0.95) 0%, 
+                rgba(255, 232, 240, 0.95) 50%, 
+                rgba(255, 248, 243, 0.95) 100%);
+        }
+
+        .hero-content {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            gap: 1.5rem;
+            width: 100%;
+            max-width: 600px;
+        }
+
+        .profile-image {
+            width: 200px;
+            height: 200px;
+            border-radius: 50%;
+            background: var(--gradient-rose);
+            padding: 6px;
+            box-shadow: 
+                0 25px 50px rgba(255, 107, 157, 0.3),
+                0 0 0 12px rgba(255, 255, 255, 0.8);
+            margin-bottom: 1rem;
+            transition: transform 0.3s ease;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .profile-image::before {
+            content: '';
+            position: absolute;
+            inset: 6px;
+            border-radius: 50%;
+            background: url('https://images.unsplash.com/photo-1508214751196-bcfd4ca60f91?w=400&h=400&fit=crop&crop=face') center/cover;
+        }
+
+        .profile-image::after {
+            content: '✨';
+            position: absolute;
+            top: 8%;
+            right: 8%;
+            font-size: 2rem;
+            animation: sparkle 3s ease-in-out infinite;
+        }
+
+        @keyframes sparkle {
+            0%, 100% { opacity: 1; transform: scale(1) rotate(0deg); }
+            50% { opacity: 0.7; transform: scale(1.2) rotate(20deg); }
+        }
+
+        .hero-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.8rem;
+            font-weight: 700;
+            background: var(--gradient-sunset);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+            line-height: 1.1;
+        }
+
+        .hero-subtitle {
+            font-size: 1rem;
+            color: var(--primary-rose);
+            margin-bottom: 0.5rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        .hero-specialty {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 0.7rem 1.5rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            color: var(--primary-rose);
+            box-shadow: var(--shadow-soft);
+            margin-bottom: 1rem;
+            border: 2px solid rgba(255, 107, 157, 0.2);
+        }
+
+        .hero-description {
+            font-size: 1rem;
+            color: var(--charcoal);
+            margin-bottom: 1.5rem;
+            line-height: 1.6;
+            max-width: 450px;
+            opacity: 0.9;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .stat {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.9);
+            padding: 1.2rem 1rem;
+            border-radius: 15px;
+            box-shadow: var(--shadow-soft);
+            min-width: 90px;
+            border: 2px solid rgba(255, 107, 157, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        .stat:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-medium);
+            border-color: var(--primary-rose);
+        }
+
+        .stat-number {
+            font-size: 1.8rem;
+            font-weight: 700;
+            background: var(--gradient-rose);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            line-height: 1;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .stat-label {
+            font-size: 0.75rem;
+            color: var(--charcoal);
+            margin-top: 0.3rem;
+            font-weight: 600;
+            opacity: 0.8;
+            text-transform: uppercase;
+        }
+
+        .action-buttons {
+            display: flex;
+            gap: 0.8rem;
+            justify-content: center;
+            margin-bottom: 1.5rem;
+            width: 100%;
+            max-width: 360px;
+        }
+
+        .action-btn {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+            background: var(--gradient-rose);
+            color: var(--white);
+            border: none;
+            padding: 0.9rem 1.2rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            box-shadow: var(--shadow-soft);
+        }
+
+        .action-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+        }
+
+        .social-links a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.9);
+            color: var(--primary-rose);
+            border-radius: 50%;
+            text-decoration: none;
+            transition: all 0.3s ease;
+            box-shadow: var(--shadow-soft);
+            border: 2px solid rgba(255, 107, 157, 0.15);
+        }
+
+        .social-links a:hover {
+            background: var(--gradient-rose);
+            color: var(--white);
+            transform: translateY(-3px);
+        }
+
+        /* Contact Details Card - Optimized */
+        .contact-details-card {
+            background: rgba(255, 255, 255, 0.95);
+            margin: 2rem auto;
+            padding: 2rem 1.5rem;
+            border-radius: 25px;
+            box-shadow: var(--shadow-medium);
+            border: 2px solid rgba(255, 107, 157, 0.15);
+            max-width: 600px;
+            backdrop-filter: blur(20px);
+        }
+
+        .contact-details-card h3 {
+            text-align: center;
+            background: var(--gradient-rose);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1.5rem;
+            font-size: 1.8rem;
+            font-family: 'Cormorant Garamond', serif;
+            font-weight: 700;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+            padding: 1rem;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: inherit;
+            border: 1px solid rgba(255, 107, 157, 0.1);
+        }
+
+        .contact-item:hover {
+            background: rgba(255, 107, 157, 0.08);
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-soft);
+        }
+
+        .contact-icon {
+            width: 45px;
+            height: 45px;
+            background: var(--gradient-rose);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1rem;
+            color: var(--white);
+            flex-shrink: 0;
+        }
+
+        .contact-info {
+            flex: 1;
+        }
+
+        .contact-label {
+            font-size: 0.8rem;
+            color: var(--primary-rose);
+            margin-bottom: 0.2rem;
+            font-weight: 700;
+            text-transform: uppercase;
+        }
+
+        .contact-value {
+            font-size: 0.9rem;
+            color: var(--charcoal);
+            font-weight: 500;
+        }
+
+        /* Sections - Optimized */
+        .section {
+            padding: 3rem 0;
+        }
+
+        .section-title {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: var(--gradient-rose);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 1rem;
+            text-align: center;
+        }
+
+        .section-description {
+            font-size: 1rem;
+            color: var(--charcoal);
+            text-align: center;
+            margin-bottom: 2rem;
+            opacity: 0.8;
+        }
+
+        /* About Section - Compact */
+        .about-content {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2rem;
+            border-radius: 20px;
+            box-shadow: var(--shadow-soft);
+            border: 2px solid rgba(255, 107, 157, 0.15);
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .about-text {
+            font-size: 0.95rem;
+            line-height: 1.6;
+            color: var(--charcoal);
+            margin-bottom: 1.5rem;
+            opacity: 0.9;
+        }
+
+        .credentials {
+            background: rgba(255, 107, 157, 0.06);
+            padding: 1.5rem;
+            border-radius: 15px;
+            margin-top: 1.5rem;
+        }
+
+        .credentials h4 {
+            color: var(--primary-rose);
+            margin-bottom: 1rem;
+            font-size: 1.1rem;
+            text-align: center;
+            font-weight: 700;
+        }
+
+        .credentials ul {
+            list-style: none;
+            font-size: 0.85rem;
+        }
+
+        .credentials li {
+            padding: 0.4rem 0;
+            position: relative;
+            padding-left: 1.5rem;
+            color: var(--charcoal);
+            opacity: 0.9;
+        }
+
+        .credentials li::before {
+            content: '💄';
+            position: absolute;
+            left: 0;
+            font-size: 0.9rem;
+        }
+
+        /* Services Grid - Optimized */
+        .services-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 1.5rem;
+            box-shadow: var(--shadow-soft);
+            border: 2px solid rgba(255, 107, 157, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .service-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .service-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-rose);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--white);
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+
+        .service-content h3 {
+            color: var(--primary-rose);
+            font-size: 1.2rem;
+            font-weight: 700;
+            margin: 0;
+        }
+
+        .service-content p {
+            color: var(--charcoal);
+            font-size: 0.9rem;
+            line-height: 1.5;
+            margin-top: 0.5rem;
+            opacity: 0.9;
+        }
+
+        /* Portfolio Slider - Optimized */
+        .portfolio-slider {
+            position: relative;
+            max-width: 900px;
+            margin: 0 auto;
+            overflow: hidden;
+            border-radius: 20px;
+            box-shadow: var(--shadow-medium);
+            background: var(--white);
+        }
+
+        .portfolio-track {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+
+        .portfolio-slide {
+            min-width: 100%;
+            position: relative;
+            aspect-ratio: 16/9;
+            overflow: hidden;
+        }
+
+        .portfolio-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+
+        .portfolio-overlay {
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(45deg, 
+                rgba(255, 107, 157, 0.85) 0%, 
+                rgba(201, 167, 235, 0.85) 100%);
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            opacity: 0;
+            transition: all 0.4s ease;
+            color: var(--white);
+            text-align: center;
+            padding: 2rem;
+        }
+
+        .portfolio-slide:hover .portfolio-overlay {
+            opacity: 1;
+        }
+
+        .portfolio-slide:hover .portfolio-image {
+            transform: scale(1.05);
+        }
+
+        .portfolio-title {
+            font-size: 1.5rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .portfolio-description {
+            font-size: 0.95rem;
+            font-weight: 500;
+            opacity: 0.95;
+        }
+
+        .portfolio-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.9);
+            color: var(--primary-rose);
+            border: none;
+            width: 45px;
+            height: 45px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1.2rem;
+            transition: all 0.3s ease;
+            z-index: 10;
+        }
+
+        .portfolio-nav:hover {
+            background: var(--primary-rose);
+            color: var(--white);
+            transform: translateY(-50%) scale(1.1);
+        }
+
+        .portfolio-nav.prev {
+            left: 15px;
+        }
+
+        .portfolio-nav.next {
+            right: 15px;
+        }
+
+        .portfolio-indicators {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 1rem;
+            background: var(--white);
+        }
+
+        .portfolio-dot {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: rgba(255, 107, 157, 0.3);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .portfolio-dot.active {
+            background: var(--primary-rose);
+            transform: scale(1.2);
+        }
+
+        /* Testimonials Slider - Optimized */
+        .testimonials-slider {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+            overflow: hidden;
+            border-radius: 20px;
+            box-shadow: var(--shadow-medium);
+        }
+
+        .testimonials-track {
+            display: flex;
+            transition: transform 0.5s ease;
+        }
+
+        .testimonial-slide {
+            min-width: 100%;
+            background: rgba(255, 255, 255, 0.95);
+            padding: 2rem;
+            position: relative;
+        }
+
+        .testimonial-slide::before {
+            content: '"';
+            position: absolute;
+            top: 1rem;
+            left: 1.5rem;
+            font-size: 3rem;
+            color: var(--primary-rose);
+            opacity: 0.2;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .testimonial-text {
+            font-size: 1rem;
+            line-height: 1.6;
+            color: var(--charcoal);
+            margin-bottom: 1.5rem;
+            font-style: italic;
+            opacity: 0.9;
+            position: relative;
+            z-index: 1;
+        }
+
+        .testimonial-author {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+        }
+
+        .author-image {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: var(--gradient-rose);
+            padding: 2px;
+        }
+
+        .author-image img {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        .author-info h4 {
+            color: var(--primary-rose);
+            font-size: 1rem;
+            font-weight: 700;
+            margin-bottom: 0.2rem;
+        }
+
+        .author-info p {
+            font-size: 0.8rem;
+            color: var(--charcoal);
+            opacity: 0.7;
+        }
+
+        .stars {
+            color: var(--accent-gold);
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .testimonial-nav {
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+            background: rgba(255, 255, 255, 0.9);
+            color: var(--primary-rose);
+            border: none;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: all 0.3s ease;
+            z-index: 10;
+        }
+
+        .testimonial-nav:hover {
+            background: var(--primary-rose);
+            color: var(--white);
+        }
+
+        .testimonial-nav.prev {
+            left: 10px;
+        }
+
+        .testimonial-nav.next {
+            right: 10px;
+        }
+
+        .testimonial-indicators {
+            display: flex;
+            justify-content: center;
+            gap: 0.5rem;
+            padding: 1rem;
+            background: var(--white);
+        }
+
+        .testimonial-dot {
+            width: 6px;
+            height: 6px;
+            border-radius: 50%;
+            background: rgba(255, 107, 157, 0.3);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .testimonial-dot.active {
+            background: var(--primary-rose);
+            transform: scale(1.3);
+        }
+
+        /* Pricing Cards - Compact */
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 1.5rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .pricing-card {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 20px;
+            padding: 2rem 1.5rem;
+            box-shadow: var(--shadow-soft);
+            border: 2px solid rgba(255, 107, 157, 0.15);
+            transition: all 0.3s ease;
+            text-align: center;
+            position: relative;
+        }
+
+        .pricing-card.featured {
+            border: 3px solid var(--primary-rose);
+            transform: scale(1.02);
+        }
+
+        .pricing-card.featured::before {
+            content: 'Most Popular ⭐';
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: var(--gradient-rose);
+            color: var(--white);
+            padding: 0.3rem 1rem;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 700;
+        }
+
+        .pricing-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .pricing-title {
+            font-size: 1.3rem;
+            color: var(--primary-rose);
+            font-weight: 700;
+            margin-bottom: 0.8rem;
+            font-family: 'Cormorant Garamond', serif;
+        }
+
+        .pricing-price {
+            font-size: 2.2rem;
+            font-weight: 700;
+            background: var(--gradient-sunset);
+            background-clip: text;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 0.5rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .pricing-duration {
+            font-size: 0.9rem;
+            color: var(--charcoal);
+            opacity: 0.7;
+            margin-bottom: 1.5rem;
+        }
+
+        .pricing-features {
+            list-style: none;
+            margin-bottom: 1.5rem;
+            text-align: left;
+        }
+
+        .pricing-features li {
+            padding: 0.5rem 0;
+            color: var(--charcoal);
+            font-size: 0.9rem;
+            position: relative;
+            padding-left: 1.5rem;
+        }
+
+        .pricing-features li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--primary-rose);
+            font-weight: 700;
+        }
+
+        .pricing-btn {
+            background: var(--gradient-rose);
+            color: var(--white);
+            border: none;
+            padding: 0.8rem 2rem;
+            border-radius: 25px;
+            font-size: 0.9rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            width: 100%;
+        }
+
+        .pricing-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-soft);
+        }
+
+        /* FAQ Section - Compact */
+        .faq-list {
+            display: flex;
+            flex-direction: column;
+            gap: 1rem;
+            max-width: 700px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: rgba(255, 255, 255, 0.95);
+            border-radius: 15px;
+            padding: 1.2rem;
+            box-shadow: var(--shadow-soft);
+            border: 2px solid rgba(255, 107, 157, 0.15);
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item:hover {
+            border-color: var(--primary-rose);
+        }
+
+        .faq-question {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            color: var(--primary-rose);
+            font-weight: 700;
+            font-size: 1rem;
+        }
+
+        .faq-question i {
+            transition: transform 0.3s ease;
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        .faq-answer {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease;
+            color: var(--charcoal);
+            font-size: 0.9rem;
+            line-height: 1.5;
+            opacity: 0.9;
+        }
+
+        .faq-item.active .faq-answer {
+            max-height: 200px;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid rgba(255, 107, 157, 0.2);
+        }
+
+        /* Back to Top */
+        .back-to-top {
+            position: fixed;
+            bottom: 1.5rem;
+            right: 1.5rem;
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-rose);
+            color: var(--white);
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+            z-index: 1000;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+            box-shadow: var(--shadow-medium);
+        }
+
+        .back-to-top.visible {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .back-to-top:hover {
+            transform: translateY(-5px) scale(1.1);
+        }
+
+        /* Responsive Design */
+        @media (min-width: 640px) {
+            .services-grid,
+            .pricing-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media (min-width: 1024px) {
+            .services-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+            .pricing-grid {
+                grid-template-columns: repeat(3, 1fr);
+            }
+        }
+
+        @media (max-width: 768px) {
+            .container {
+                padding: 0 1rem;
+            }
+
+            .hero-title {
+                font-size: 2.2rem;
+            }
+
+            .profile-image {
+                width: 180px;
+                height: 180px;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .portfolio-nav,
+            .testimonial-nav {
+                width: 35px;
+                height: 35px;
+                font-size: 0.9rem;
+            }
+
+            .contact-details-card {
+                margin: 1.5rem;
+                padding: 1.5rem;
+            }
+        }
+
+        /* Loading States */
+        .spinner {
+            display: inline-block;
+            width: 16px;
+            height: 16px;
+            border: 2px solid rgba(255, 255, 255, 0.3);
+            border-top: 2px solid var(--white);
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .screenshot-area {
+            background: linear-gradient(135deg, #fff8f3 0%, #ffe8f0 50%, #fff8f3 100%);
+        }
+    </style>
+</head>
+<body>
+    <!-- Screenshot Area -->
+    <div class="screenshot-area">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <div class="profile-image"></div>
+                    
+                    <h1 class="hero-title">Sophia Rose</h1>
+                    <p class="hero-subtitle">Makeup Artist</p>
+                    <div class="hero-specialty">
+                        <i class="fas fa-sparkles"></i>
+                        Bridal • Editorial • Special Effects
+                    </div>
+                    <p class="hero-description">Transforming beauty visions into reality with artistry, precision, and passion. Creating stunning looks for your most memorable moments.</p>
+                    
+                    <div class="hero-stats">
+                        <div class="stat">
+                            <div class="stat-number">8+</div>
+                            <div class="stat-label">Years</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">500+</div>
+                            <div class="stat-label">Brides</div>
+                        </div>
+                        <div class="stat">
+                            <div class="stat-number">1200+</div>
+                            <div class="stat-label">Clients</div>
+                        </div>
+                    </div>
+
+                    <div class="action-buttons">
+                        <button class="action-btn" onclick="saveContact()">
+                            <i class="fas fa-address-card"></i> Save Contact
+                        </button>
+                        <button class="action-btn" onclick="takeScreenshot()">
+                            <i class="fas fa-camera"></i> Screenshot
+                        </button>
+                    </div>
+
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Pinterest"><i class="fab fa-pinterest-p"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fab fa-tiktok"></i></a>
+                        <a href="#" aria-label="Email"><i class="fas fa-envelope"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Details Card -->
+        <div class="contact-details-card">
+            <h3>Get in Touch</h3>
+
+            <a href="tel:+919876543210" class="contact-item">
+                <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                <div class="contact-info">
+                    <div class="contact-label">Call / WhatsApp</div>
+                    <div class="contact-value">+91 98765 43210</div>
+                </div>
+            </a>
+
+            <a href="mailto:sophia@beautyartistry.com" class="contact-item">
+                <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                <div class="contact-info">
+                    <div class="contact-label">Email</div>
+                    <div class="contact-value">sophia@beautyartistry.com</div>
+                </div>
+            </a>
+
+            <a href="https://www.instagram.com/sophiarosebeauty" target="_blank" class="contact-item">
+                <div class="contact-icon"><i class="fab fa-instagram"></i></div>
+                <div class="contact-info">
+                    <div class="contact-label">Instagram</div>
+                    <div class="contact-value">@sophiarosebeauty</div>
+                </div>
+            </a>
+
+            <a href="https://www.google.com/maps/search/?api=1&query=Beauty+Studio+Mumbai" target="_blank" class="contact-item">
+                <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                <div class="contact-info">
+                    <div class="contact-label">Studio Location</div>
+                    <div class="contact-value">Rose Beauty Studio, Bandra West, Mumbai</div>
+                </div>
+            </a>
+
+            <div class="contact-item">
+                <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                <div class="contact-info">
+                    <div class="contact-label">Available</div>
+                    <div class="contact-value">Mon-Sun: 9AM-8PM | By Appointment</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p class="about-text">
+                    Hello! I'm <strong>Sophia Rose</strong>, a passionate makeup artist with over 8 years of experience in the beauty industry. I specialize in creating stunning bridal looks, high-fashion editorial styles, and creative special effects makeup.
+                </p>
+                <p class="about-text">
+                    Each client is unique, and I take pride in understanding your vision and enhancing your natural beauty to create looks that make you feel confident and radiant. My goal is to create an experience that leaves you feeling beautiful inside and out.
+                </p>
+                <div class="credentials">
+                    <h4>Certifications & Training</h4>
+                    <ul>
+                        <li>Professional Makeup Artistry Diploma - London School of Beauty</li>
+                        <li>Advanced Airbrush Techniques - TEMPTU Certification</li>
+                        <li>Special Effects & Prosthetics - Cinema Makeup School</li>
+                        <li>Bridal Makeup Specialist - Indian Bridal Academy</li>
+                        <li>Color Theory & Skin Science - Advanced Beauty Institute</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Services</h2>
+            <p class="section-description">Specialized makeup artistry for every occasion</p>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon"><i class="fas fa-ring"></i></div>
+                        <div class="service-content">
+                            <h3>Bridal Makeup</h3>
+                        </div>
+                    </div>
+                    <p>Flawless bridal looks that last all day. From traditional to contemporary, airbrush to HD makeup with trial sessions.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon"><i class="fas fa-camera"></i></div>
+                        <div class="service-content">
+                            <h3>Editorial & Fashion</h3>
+                        </div>
+                    </div>
+                    <p>High-fashion looks for photoshoots, runway shows, and editorial campaigns that photograph beautifully.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon"><i class="fas fa-star"></i></div>
+                        <div class="service-content">
+                            <h3>Party & Events</h3>
+                        </div>
+                    </div>
+                    <p>Glamorous makeup for parties, corporate events, and special celebrations that boost confidence.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon"><i class="fas fa-paint-brush"></i></div>
+                        <div class="service-content">
+                            <h3>Special Effects</h3>
+                        </div>
+                    </div>
+                    <p>Creative SFX makeup for film, theatre, Halloween, and themed events with artistic transformations.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="service-content">
+                            <h3>Makeup Classes</h3>
+                        </div>
+                    </div>
+                    <p>Personalized makeup lessons for everyday wear, special occasions, or professional training.</p>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-header">
+                        <div class="service-icon"><i class="fas fa-spa"></i></div>
+                        <div class="service-content">
+                            <h3>Beauty Consulting</h3>
+                        </div>
+                    </div>
+                    <p>Personalized consultations, skincare advice, and makeup routines tailored to your features.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Portfolio</h2>
+            <p class="section-description">A showcase of my recent work</p>
+            <div class="portfolio-slider">
+                <div class="portfolio-track" id="portfolioTrack">
+                    <div class="portfolio-slide">
+                        <img src="https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?w=800&h=450&fit=crop" alt="Bridal Makeup" class="portfolio-image">
+                        <div class="portfolio-overlay">
+                            <h3 class="portfolio-title">Bridal Elegance</h3>
+                            <p class="portfolio-description">Classic bridal look with soft contouring and romantic eyes</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-slide">
+                        <img src="https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=800&h=450&fit=crop" alt="Editorial Look" class="portfolio-image">
+                        <div class="portfolio-overlay">
+                            <h3 class="portfolio-title">Editorial Fashion</h3>
+                            <p class="portfolio-description">Bold editorial makeup for high-fashion photography</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-slide">
+                        <img src="https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?w=800&h=450&fit=crop" alt="Glamour Makeup" class="portfolio-image">
+                        <div class="portfolio-overlay">
+                            <h3 class="portfolio-title">Hollywood Glamour</h3>
+                            <p class="portfolio-description">Red carpet ready look with dramatic eyes</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-slide">
+                        <img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=800&h=450&fit=crop" alt="Natural Beauty" class="portfolio-image">
+                        <div class="portfolio-overlay">
+                            <h3 class="portfolio-title">Natural Glow</h3>
+                            <p class="portfolio-description">Fresh, dewy makeup enhancing natural beauty</p>
+                        </div>
+                    </div>
+                    <div class="portfolio-slide">
+                        <img src="https://images.unsplash.com/photo-1560066984-138dadb4c035?w=800&h=450&fit=crop" alt="Special Effects" class="portfolio-image">
+                        <div class="portfolio-overlay">
+                            <h3 class="portfolio-title">Special Effects</h3>
+                            <p class="portfolio-description">Creative SFX makeup for theatrical productions</p>
+                        </div>
+                    </div>
+                </div>
+                <button class="portfolio-nav prev" onclick="changePortfolio(-1)">‹</button>
+                <button class="portfolio-nav next" onclick="changePortfolio(1)">›</button>
+                <div class="portfolio-indicators">
+                    <span class="portfolio-dot active" onclick="currentPortfolio(1)"></span>
+                    <span class="portfolio-dot" onclick="currentPortfolio(2)"></span>
+                    <span class="portfolio-dot" onclick="currentPortfolio(3)"></span>
+                    <span class="portfolio-dot" onclick="currentPortfolio(4)"></span>
+                    <span class="portfolio-dot" onclick="currentPortfolio(5)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Pricing</h2>
+            <p class="section-description">Transparent pricing for exceptional artistry</p>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3 class="pricing-title">Party Glam</h3>
+                    <div class="pricing-price">₹3,500</div>
+                    <p class="pricing-duration">Per Session</p>
+                    <ul class="pricing-features">
+                        <li>Full face makeup</li>
+                        <li>Eye makeup & lashes</li>
+                        <li>Contouring & highlighting</li>
+                        <li>Setting spray</li>
+                    </ul>
+                    <button class="pricing-btn" onclick="bookService('Party Glam')">Book Now</button>
+                </div>
+
+                <div class="pricing-card featured">
+                    <h3 class="pricing-title">Bridal Package</h3>
+                    <div class="pricing-price">₹25,000</div>
+                    <p class="pricing-duration">Complete Experience</p>
+                    <ul class="pricing-features">
+                        <li>Pre-wedding consultation</li>
+                        <li>Makeup trial session</li>
+                        <li>Wedding day makeup</li>
+                        <li>Hair styling included</li>
+                        <li>Touch-up kit</li>
+                        <li>2 free touch-ups</li>
+                    </ul>
+                    <button class="pricing-btn" onclick="bookService('Bridal Package')">Book Now</button>
+                </div>
+
+                <div class="pricing-card">
+                    <h3 class="pricing-title">Editorial/Fashion</h3>
+                    <div class="pricing-price">₹8,000</div>
+                    <p class="pricing-duration">Per Shoot</p>
+                    <ul class="pricing-features">
+                        <li>Creative makeup</li>
+                        <li>Multiple look changes</li>
+                        <li>HD/4K ready</li>
+                        <li>On-set touch-ups</li>
+                    </ul>
+                    <button class="pricing-btn" onclick="bookService('Editorial/Fashion')">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Client Love</h2>
+            <p class="section-description">What my clients say about their experience</p>
+            <div class="testimonials-slider">
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <div class="testimonial-slide">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">Sophia made me feel like an absolute princess on my wedding day! Her attention to detail and understanding of my vision was incredible. The makeup lasted through tears, dancing, and 12 hours of celebration.</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face" alt="Priya">
+                            </div>
+                            <div class="author-info">
+                                <h4>Priya Sharma</h4>
+                                <p>Bride, December 2024</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">I've worked with Sophia on multiple fashion shoots, and she never disappoints. Her creative vision and technical skills are exceptional. She understands photography and creates looks that pop on camera.</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face" alt="Rahul">
+                            </div>
+                            <div class="author-info">
+                                <h4>Rahul Mehta</h4>
+                                <p>Fashion Photographer</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">Best makeup artist in Mumbai! Sophia did my makeup for a corporate event, and I received so many compliments. She enhanced my features beautifully while keeping it professional.</p>
+                        <div class="testimonial-author">
+                            <div class="author-image">
+                                <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face" alt="Ananya">
+                            </div>
+                            <div class="author-info">
+                                <h4>Ananya Reddy</h4>
+                                <p>Corporate Client</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="testimonial-nav prev" onclick="changeTestimonial(-1)">‹</button>
+                <button class="testimonial-nav next" onclick="changeTestimonial(1)">›</button>
+                <div class="testimonial-indicators">
+                    <span class="testimonial-dot active" onclick="currentTestimonial(1)"></span>
+                    <span class="testimonial-dot" onclick="currentTestimonial(2)"></span>
+                    <span class="testimonial-dot" onclick="currentTestimonial(3)"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <div class="faq-list">
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        <span>How far in advance should I book?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        For bridal bookings, I recommend 3-6 months in advance. For other services, 2-4 weeks is ideal, though I accommodate last-minute requests based on availability.
+                    </div>
+                </div>
+
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        <span>Do you travel for appointments?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Yes! I offer mobile services throughout Mumbai and surrounding areas. Travel charges may apply. For destination events, please contact for custom packages.
+                    </div>
+                </div>
+
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        <span>Do you provide hair styling services?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Yes! I offer hair styling for bridal and special events. Hair styling is included in bridal packages and available as an add-on for other services.
+                    </div>
+                </div>
+
+                <div class="faq-item" onclick="toggleFAQ(this)">
+                    <div class="faq-question">
+                        <span>Do you offer makeup trials for brides?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        Absolutely! All bridal packages include a complimentary trial session to perfect your look and make adjustments before the big day.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+      <!-- Footer -->
+    <footer>
+        <p>Powered by <a href="https://your-url.com" target="_blank">ASPARSH</a></p>
+        <p>&copy; 2025 | All rights reserved</p>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-chevron-up"></i>
+    </button>
+
+    <script>
+        // Portfolio Slider
+        let portfolioIndex = 1;
+        
+        function changePortfolio(n) {
+            showPortfolio(portfolioIndex += n);
+        }
+        
+        function currentPortfolio(n) {
+            showPortfolio(portfolioIndex = n);
+        }
+        
+        function showPortfolio(n) {
+            const track = document.getElementById('portfolioTrack');
+            const dots = document.querySelectorAll('.portfolio-dot');
+            const totalSlides = 5;
+            
+            if (n > totalSlides) portfolioIndex = 1;
+            if (n < 1) portfolioIndex = totalSlides;
+            
+            track.style.transform = `translateX(-${(portfolioIndex - 1) * 100}%)`;
+            
+            dots.forEach(dot => dot.classList.remove('active'));
+            dots[portfolioIndex - 1].classList.add('active');
+        }
+
+        // Testimonials Slider
+        let testimonialIndex = 1;
+        
+        function changeTestimonial(n) {
+            showTestimonial(testimonialIndex += n);
+        }
+        
+        function currentTestimonial(n) {
+            showTestimonial(testimonialIndex = n);
+        }
+        
+        function showTestimonial(n) {
+            const track = document.getElementById('testimonialsTrack');
+            const dots = document.querySelectorAll('.testimonial-dot');
+            const totalSlides = 3;
+            
+            if (n > totalSlides) testimonialIndex = 1;
+            if (n < 1) testimonialIndex = totalSlides;
+            
+            track.style.transform = `translateX(-${(testimonialIndex - 1) * 100}%)`;
+            
+            dots.forEach(dot => dot.classList.remove('active'));
+            dots[testimonialIndex - 1].classList.add('active');
+        }
+
+        // Auto-advance sliders
+        setInterval(() => {
+            portfolioIndex++;
+            if (portfolioIndex > 5) portfolioIndex = 1;
+            showPortfolio(portfolioIndex);
+        }, 5000);
+
+        setInterval(() => {
+            testimonialIndex++;
+            if (testimonialIndex > 3) testimonialIndex = 1;
+            showTestimonial(testimonialIndex);
+        }, 7000);
+
+        // Save Contact Function
+        function saveContact() {
+            const vCardData = `BEGIN:VCARD
+VERSION:3.0
+FN:Sophia Rose
+ORG:Rose Beauty Studio
+TITLE:Professional Makeup Artist
+EMAIL:sophia@beautyartistry.com
+TEL:+91 98765 43210
+ADR:;;Rose Beauty Studio, Bandra West;Mumbai;;400050;India
+URL:https://sophiarosebeauty.com
+NOTE:Award-winning makeup artist specializing in bridal, editorial, and special effects makeup. 8+ years experience.
+END:VCARD`;
+
+            const blob = new Blob([vCardData], { type: "text/vcard" });
+            const url = window.URL.createObjectURL(blob);
+            const link = document.createElement("a");
+            link.href = url;
+            link.download = "Sophia_Rose_Contact.vcf";
+            link.click();
+            window.URL.revokeObjectURL(url);
+            
+            showNotification("✨ Contact saved successfully!");
+        }
+
+        // Screenshot Function
+        function takeScreenshot() {
+            const button = event.target;
+            const originalText = button.innerHTML;
+            button.innerHTML = '<span class="spinner"></span> Taking...';
+            button.disabled = true;
+            
+            const screenshotArea = document.querySelector('.screenshot-area');
+            
+            html2canvas(screenshotArea, {
+                useCORS: true,
+                allowTaint: true,
+                backgroundColor: '#fff8f3',
+                scale: 2,
+                logging: false,
+                width: screenshotArea.scrollWidth,
+                height: screenshotArea.scrollHeight
+            }).then(canvas => {
+                const link = document.createElement('a');
+                link.download = 'Sophia_Rose_Portfolio.png';
+                link.href = canvas.toDataURL('image/png');
+                link.click();
+                
+                button.innerHTML = originalText;
+                button.disabled = false;
+                showNotification("✨ Screenshot saved successfully!");
+            }).catch(error => {
+                console.error('Error:', error);
+                showNotification("Error taking screenshot.");
+                button.innerHTML = originalText;
+                button.disabled = false;
+            });
+        }
+
+        // Book Service Function
+        function bookService(service) {
+            showNotification(`📅 To book ${service}: Call +91 98765 43210 or email sophia@beautyartistry.com`);
+        }
+
+        // Toggle FAQ Function
+        function toggleFAQ(element) {
+            const wasActive = element.classList.contains('active');
+            
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+            
+            if (!wasActive) {
+                element.classList.add('active');
+            }
+        }
+
+        // Notification Function
+        function showNotification(message) {
+            const notification = document.createElement('div');
+            notification.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background: var(--gradient-rose);
+                color: white;
+                padding: 1rem 1.5rem;
+                border-radius: 15px;
+                box-shadow: var(--shadow-medium);
+                z-index: 10000;
+                font-weight: 600;
+                max-width: 300px;
+                transform: translateX(400px);
+                transition: transform 0.3s ease;
+                font-size: 0.9rem;
+            `;
+            notification.textContent = message;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.style.transform = 'translateX(0)';
+            }, 100);
+            
+            setTimeout(() => {
+                notification.style.transform = 'translateX(400px)';
+                setTimeout(() => {
+                    document.body.removeChild(notification);
+                }, 300);
+            }, 3000);
+        }
+
+        // Back to top functionality
+        window.addEventListener('scroll', function() {
+            const backToTop = document.querySelector('.back-to-top');
+            if (window.scrollY > 300) {
+                backToTop.classList.add('visible');
+            } else {
+                backToTop.classList.remove('visible');
+            }
+        });
+
+        document.querySelector('.back-to-top').addEventListener('click', function() {
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+        });
+
+        // Contact item clicks
+        document.querySelectorAll('.contact-item').forEach(item => {
+            item.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href && href !== '#') {
+                    e.preventDefault();
+                    if (href.startsWith('tel:') || href.startsWith('mailto:')) {
+                        window.location.href = href;
+                    } else {
+                        window.open(href, '_blank');
+                    }
+                }
+            });
+        });
+
+        // Social links
+        document.querySelectorAll('.social-links a').forEach(link => {
+            link.addEventListener('click', function(e) {
+                e.preventDefault();
+                showNotification('Follow @sophiarosebeauty for inspiration! 💕');
+            });
+        });
+
+        // Touch support for sliders
+        let startX = 0;
+        let endX = 0;
+        
+        function handleTouch(element, callback) {
+            element.addEventListener('touchstart', e => {
+                startX = e.changedTouches[0].screenX;
+            });
+            
+            element.addEventListener('touchend', e => {
+                endX = e.changedTouches[0].screenX;
+                const diff = startX - endX;
+                if (Math.abs(diff) > 50) {
+                    callback(diff > 0 ? 1 : -1);
+                }
+            });
+        }
+
+        handleTouch(document.querySelector('.portfolio-slider'), changePortfolio);
+        handleTouch(document.querySelector('.testimonials-slider'), changeTestimonial);
+
+        // Loading animation
+        window.addEventListener('load', () => {
+            document.body.style.opacity = '1';
+        });
+        
+        document.body.style.opacity = '0';
+        document.body.style.transition = 'opacity 0.5s ease';
+
+        console.log('✨ Sophia Rose Optimized Portfolio loaded!');
+    </script>
+</body>
+</html>
